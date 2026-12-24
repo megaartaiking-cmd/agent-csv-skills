@@ -115,7 +115,7 @@ Yes — copy `skills/csv-data/` as a template, write a SKILL.md with a clear nam
 
 `clean` never overwrites your input, so verify the output before using it downstream:
 
-1. Run `summarize` on both files and compare row counts — the difference should match the duplicates and blank rows you expected to lose.
+1. Run `summary` on both files and compare row counts — the difference should match the duplicates and blank rows you expected to lose.
 2. Spot-check a column with leading zeros (ZIP codes, phone numbers) to confirm they survived as text.
 3. If a column comes back empty or merged, the source may use semicolons instead of commas — check the raw file's first line before re-running.
 
