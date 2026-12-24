@@ -111,6 +111,14 @@ The tool says so. It does not write an empty file and call it done.
 **Can I add a skill?**
 Yes — copy `skills/csv-data/` as a template, write a SKILL.md with a clear name, description, workflow, and rules, and open a pull request.
 
+## Quality Check After Cleaning
+
+`clean` never overwrites your input, so verify the output before using it downstream:
+
+1. Run `summarize` on both files and compare row counts — the difference should match the duplicates and blank rows you expected to lose.
+2. Spot-check a column with leading zeros (ZIP codes, phone numbers) to confirm they survived as text.
+3. If a column comes back empty or merged, the source may use semicolons instead of commas — check the raw file's first line before re-running.
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep skills small, one job per skill, with a tested command in `tools/csvtool.py`. Please do not add dependencies — stdlib only.
