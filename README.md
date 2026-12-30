@@ -146,6 +146,24 @@ More offline Agent Skills by the same author — one focused skill per repo:
 **Keywords:** agent skills, AI agent CSV, CSV cleaning, CSV to JSON, CSV to Markdown, Claude Code skills, Cursor skills, offline CSV tool, Python CSV CLI, data cleaning
 
 
+---
+
+## 🌱 Beginner Path: Your First 5 Minutes
+
+New to the skill? Run these three steps in order on any CSV you already have:
+
+1. **Look before you touch.** Summarize the file first so you know its shape — rows, columns, and which columns are mostly empty:
+
+   ```bash
+   python tools/csvtool.py summary your-file.csv
+   ```
+
+2. **Clean a copy, never the original.** Ask the agent to clean the file into a new name (for example `your-file-clean.csv`). Cleaning trims whitespace, drops fully empty rows, and removes exact duplicates — your source file stays untouched if you need to start again.
+3. **Ask one question of the cleaned file.** Filter it, summarize a column, or convert it to JSON or a Markdown table. One question at a time keeps the output easy to sanity-check against the summary from step 1.
+
+If the summary in step 1 shows one giant column instead of several, the file is probably semicolon- or tab-separated — tell the agent that before cleaning, so it parses the delimiter correctly instead of treating each row as a single value.
+
+
 🔗 **New free skills:** [Universal Brain](https://github.com/megaartaiking-cmd/universal-ai-upgrade), [Viral Faceless Shorts Machine](https://github.com/megaartaiking-cmd/viral-faceless-shorts-machine), [Awwwards Website Designer](https://github.com/megaartaiking-cmd/awwwards-website-designer), [Faceless YouTube Automation](https://github.com/megaartaiking-cmd/faceless-youtube-automation), [Code Debugger](https://github.com/megaartaiking-cmd/code-debugger-incident-fixer) — more free AI skills on [Agensi.io](https://www.agensi.io) and https://github.com/megaartaiking-cmd
 
 ⭐ Star this repo if it helps you.
